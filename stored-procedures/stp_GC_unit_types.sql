@@ -1,0 +1,7 @@
+-- ----- LISTA DE TIPOS DE UNIDAD -----
+DELIMITER $$
+CREATE OR REPLACE PROCEDURE stp_GC_unit_types()
+BEGIN
+    SELECT id, name FROM tbl_unit_types ORDER BY id ASC;
+END$$
+DELIMITER ;

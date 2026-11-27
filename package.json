@@ -1,0 +1,23 @@
+{
+  "name": "dhagama_db",
+  "version": "1.0.0",
+  "description": "Base de datos de DHAGAMA Transportes (MariaDB)",
+  "scripts": {
+    "status": "node scripts/migrate.mjs status",
+    "migrate": "node scripts/migrate.mjs migrate",
+    "new": "node scripts/migrate.mjs new",
+    "changelog": "node scripts/migrate.mjs changelog",
+    "baseline": "node scripts/migrate.mjs baseline",
+    "reset": "node scripts/migrate.mjs reset",
+    "admin-link": "node scripts/migrate.mjs admin-link",
+    "test": "node scripts/test-rules.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.24.6"
+  }
+}

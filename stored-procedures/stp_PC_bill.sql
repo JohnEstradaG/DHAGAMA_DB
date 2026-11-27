@@ -1,0 +1,9 @@
+-- ----- DETALLE DE FACTURA -----
+DELIMITER $$
+CREATE OR REPLACE PROCEDURE stp_PC_bill(
+    IN pid INT(11)
+)
+BEGIN
+    SELECT * FROM v_bills WHERE id = pid;
+END$$
+DELIMITER ;

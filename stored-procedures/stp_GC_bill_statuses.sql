@@ -1,0 +1,7 @@
+-- ----- LISTA DE ESTADOS DE FACTURA -----
+DELIMITER $$
+CREATE OR REPLACE PROCEDURE stp_GC_bill_statuses()
+BEGIN
+    SELECT id, name FROM tbl_bill_status ORDER BY id ASC;
+END$$
+DELIMITER ;
