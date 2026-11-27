@@ -61,12 +61,12 @@ try {
     const ownerB = await id('stp_C_owner', 'Propietario B', '5554444444', 20, 'external');
     const opA = await id('stp_C_operator', 'Juan', 'Perez', 'Lopez', 'juan@example.com', 'LIC1', '5555555555', null);
     const opB = await id('stp_C_operator', 'Luis', null, 'Gomez', null, 'LIC2', null, null);
-    const unitA = await id('stp_C_unit', 'AAA-111', 'Kenworth', '30t', null, 1, ownerA);
-    const unitB = await id('stp_C_unit', 'BBB-222', 'Freightliner', '20t', null, 2, ownerB);
+    const unitA = await id('stp_C_unit', 'AAA-111', 'Kenworth', 'T800', '30t', 'Blanco', 2020, null, 1, ownerA);
+    const unitB = await id('stp_C_unit', 'BBB-222', 'Freightliner', 'Cascadia', '20t', 'Rojo', 2019, null, 2, ownerB);
     const rateA = await id('stp_C_rate', 'Norte Trailer', clientA, delivery, 1, 10000, 1200);
     const rateB = await id('stp_C_rate', 'Norte Torton', clientB, delivery, 2, 5000, 700);
 
-    await rejects('placas únicas', 'Duplicate', () => call('stp_C_unit', 'AAA-111', null, null, null, 1, ownerA));
+    await rejects('placas únicas', 'Duplicate', () => call('stp_C_unit', 'AAA-111', null, null, null, null, null, null, 1, ownerA));
     check('lista de unidades filtrada por propietario', (await call('stp_GC_units', '', 0, ownerA)).map((u) => u.plates), ['AAA-111']);
 
     // ------------------------------------------------------------ viajes: cálculo

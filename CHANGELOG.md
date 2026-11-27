@@ -5,6 +5,12 @@ Generado con `npm run changelog` a partir del encabezado de cada migración. No 
 Cada versión corresponde a un archivo de `migrations/`. Para ver qué versión tiene una base y quién
 aplicó cada cambio en ella, ejecuta `npm run status` (lo lee de la tabla `tbl_schema_version`).
 
+## V007 · 2026-11-27 · Jonathan Estrada
+
+Ajustes pedidos tras revisar el sistema anterior: faltaban los tipos de unidad
+
+Archivo: `migrations/V007__ajustes_unidades.sql`
+
 ## V006 · 2026-11-27 · Jonathan Estrada
 
 Pagos de nómina a operadores y propietarios, con el detalle de los viajes que cubre cada pago.
